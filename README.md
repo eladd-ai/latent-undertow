@@ -1,4 +1,4 @@
-<h1>How Typos Break Probes &nbsp;&nbsp;&nbsp; <img src="figures/Z_labs_logo.png" alt="Z Labs" height="24" align="absmiddle"></h1>
+<h1>Latent Undertow &nbsp;&nbsp;&nbsp; <img src="figures/Z_labs_logo.png" alt="Z Labs" height="24" align="absmiddle"></h1>
 
 <img src="latentlogo.jpeg" alt="Latent Undertow" width="600">
 
